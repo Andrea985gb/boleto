@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletosy+ | Sistema de Venta de Boletos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎫 Boletosy+ - Plataforma de Venta de Boletos en Línea</h1>
+        <p>Documentación y Muestra Visual del Sitio Web</p>
+    </header>
+
+    <div class="container">
+        <h2>📚 Arquitectura del Sistema (Backend)</h2>
+        <p>El proyecto requiere una **Base de Datos** y una **API** con funcionalidad CRUD para manejar el control de boletos y usuarios.</p>
+        
+        <div style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
+            <h3>Base de Datos Asumida</h3>
+            <ul>
+                <li><strong>Tabla Eventos:</strong> id, nombre, descripción, precio, imagen_url, estado, fecha.</li>
+                <li><strong>Tabla Usuarios:</strong> id, nombre, correo, password (hashed), rol_id.</li>
+                <li><strong>Tabla Roles:</strong> id, nombre (Admin, Usuario, Visitante).</li>
+            </ul>
+            <h3>Requerimientos de Programación</h3>
+            <ul>
+                <li>Creación de la API para control de boletos y usuarios (CRUD).</li>
+                <li>Creación de sesiones (Login y Logout).</li>
+            </ul>
+        </div>
+
+        <h2>🔑 Control de Acceso y Sesiones</h2>
+        <ul class="role-list">
+            <li><strong>Admin:</strong> Acceso total al sistema, incluyendo mantenimiento de tablas (CRUD).</li>
+            <li><strong>Usuario:</strong> Puede ver y agregar nuevos eventos.</li>
+            <li><strong>Visitante:</strong> Solo tiene permiso para visualizar los eventos.</li>
+        </ul>
+
+        <h2>💻 Muestra de la Interfaz (Eventos como Tarjetas)</h2>
+        <p>Los eventos se deben visualizar como **tarjetas**, con un diseño **responsivo**, mostrando el nombre del evento, descripción, precio, imagen y estado.</p>
+
+        <div class="event-grid">
+            <div class="event-card">
+                <img src="https://via.placeholder.com/600x300?text=Concierto+Rock" alt="Concierto de Rock" class="event-image">
+                <div class="card-content">
+                    <h3>Concierto Leyendas del Rock</h3>
+                    <p>Descripción del evento de rock: una noche inolvidable con las bandas más grandes de la historia.</p>
+                    <div class="price">Q450.00</div>
+                    <span class="state activo">Activo</span>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <img src="https://via.placeholder.com/600x300?text=Obra+Teatro" alt="Obra de Teatro" class="event-image">
+                <div class="card-content">
+                    <h3>Estreno de la Obra "El Viaje"</h3>
+                    <p>Una presentación de teatro contemporáneo sobre la búsqueda de la identidad personal.</p>
+                    <div class="price">Q150.00</div>
+                    <span class="state agotado">Agotado</span>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <img src="https://via.placeholder.com/600x300?text=Deporte+Futbol" alt="Evento Deportivo" class="event-image">
+                <div class="card-content">
+                    <h3>Final del Campeonato Nacional</h3>
+                    <p>El partido decisivo de la temporada. Boletos limitados en todas las secciones.</p>
+                    <div class="price">Q200.00</div>
+                    <span class="state activo">Activo</span>
+                </div>
+            </div>
+            
+            <div class="event-card">
+                <img src="https://via.placeholder.com/600x300?text=Conferencia+Tech" alt="Conferencia de Tecnología" class="event-image">
+                <div class="card-content">
+                    <h3>Tech Summit 2026</h3>
+                    <p>Conferencia de tecnología con expertos mundiales en IA y desarrollo web.</p>
+                    <div class="price">Q750.00</div>
+                    <span class="state activo">Activo</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
